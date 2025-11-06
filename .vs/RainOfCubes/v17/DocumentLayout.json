@@ -1,0 +1,562 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\counter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\counter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\spawnwers\\basespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnwers\\basespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|d:\\\u044E\u043D\u0438\u0442\u0438\\rainofcubes\\assets\\scripts\\gameelements\\elementtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\elementtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\element.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\element.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\spawnwers\\bombspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnwers\\bombspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|d:\\\u044E\u043D\u0438\u0442\u0438\\rainofcubes\\assets\\scripts\\floor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\floor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\bomb\\bomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\bomb\\bomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\spawnwers\\spawnercube\\cubespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnwers\\spawnercube\\cubespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\spawnwers\\logicspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnwers\\logicspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\cube\\paintercube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\cube\\paintercube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\bomb\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\bomb\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\bomb\\painterbomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\bomb\\painterbomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\cube\\countercubelife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\cube\\countercubelife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\assets\\scripts\\gameelements\\cube\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6114A672-AF5D-680C-9A13-F339BED53E8B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameelements\\cube\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Element.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Element.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SpawnerObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\CubeSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CubeSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnPoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SpawnPoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\CounterCubeLife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CounterCubeLife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Bomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Painter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Painter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\BaseSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\BaseSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\Explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Bomb\\Explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\Bomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Bomb\\Bomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\PainterBomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Bomb\\PainterBomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\Cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Cube\\Cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\PainterCube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Cube\\PainterCube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\CounterCubeLife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Cube\\CounterCubeLife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\PainterElement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\GameElements\\PainterElement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerCube\\CubeSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SpawnerCube\\CubeSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerCube\\Spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SpawnerCube\\Spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ElementType.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\ElementType.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\ElementType.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\ElementType.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\ElementType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:59:30.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Counter.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Counter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Counter.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Counter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Counter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:14:41.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PainterCube.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Cube\\PainterCube.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Cube\\PainterCube.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Cube\\PainterCube.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Cube\\PainterCube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:18:31.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CounterCubeLife.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Cube\\CounterCubeLife.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Cube\\CounterCubeLife.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Cube\\CounterCubeLife.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Cube\\CounterCubeLife.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:18:10.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Cube\\Cube.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Cube\\Cube.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Cube\\Cube.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Cube\\Cube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:17:07.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bomb.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Bomb\\Bomb.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Bomb\\Bomb.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Bomb\\Bomb.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Bomb\\Bomb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:03:36.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Explosion.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Bomb\\Explosion.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Bomb\\Explosion.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Bomb\\Explosion.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Bomb\\Explosion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:09:17.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CubeSpawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\SpawnerCube\\CubeSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawnwers\\SpawnerCube\\CubeSpawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\SpawnerCube\\CubeSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawnwers\\SpawnerCube\\CubeSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:05:45.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LogicSpawn.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\LogicSpawn.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawnwers\\LogicSpawn.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\LogicSpawn.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawnwers\\LogicSpawn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:04:46.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PainterBomb.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Bomb\\PainterBomb.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Bomb\\PainterBomb.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Bomb\\PainterBomb.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Bomb\\PainterBomb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:50:19.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PainterElement.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\PainterElement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\PainterElement.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\PainterElement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\PainterElement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:48:30.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Element.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Element.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameElements\\Element.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\GameElements\\Element.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameElements\\Element.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:46:24.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Explosion.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\Explosion.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bomb\\Explosion.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\Explosion.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bomb\\Explosion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:20:56.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CubeSpawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerCube\\CubeSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnerCube\\CubeSpawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerCube\\CubeSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnerCube\\CubeSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:11:54.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerCube\\Spawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnerCube\\Spawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerCube\\Spawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnerCube\\Spawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:14:46.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseSpawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\BaseSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawnwers\\BaseSpawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\BaseSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawnwers\\BaseSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:22:31.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BombSpawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\BombSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawnwers\\BombSpawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawnwers\\BombSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawnwers\\BombSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:55:47.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Element.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Element.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Element.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Element.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Element.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:21:26.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SpawnerObject.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnerObject.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnerObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnerObject.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:31:38.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Spawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:30:25.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaseSpawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\BaseSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BaseSpawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\BaseSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BaseSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T09:01:22.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\Cube.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Cube\\Cube.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\Cube.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Cube\\Cube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:29:45.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PainterCube.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\PainterCube.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Cube\\PainterCube.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\PainterCube.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Cube\\PainterCube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:29:05.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CounterCubeLife.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\CounterCubeLife.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Cube\\CounterCubeLife.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube\\CounterCubeLife.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Cube\\CounterCubeLife.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:19:39.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Bomb.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\Bomb.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bomb\\Bomb.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\Bomb.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bomb\\Bomb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:44:33.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Bomb.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bomb.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bomb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:42:08.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Painter.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Painter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Painter.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Painter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Painter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T09:05:06.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CounterCubeLife.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\CounterCubeLife.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CounterCubeLife.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\CounterCubeLife.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CounterCubeLife.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T08:21:13.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PainterBomb.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\PainterBomb.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bomb\\PainterBomb.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Bomb\\PainterBomb.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bomb\\PainterBomb.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:44:26.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SpawnPoint.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnPoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnPoint.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\SpawnPoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-23T08:43:56.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Floor.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Floor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Floor.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Floor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Floor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T08:46:46.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CubeSpawner.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\CubeSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CubeSpawner.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\CubeSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CubeSpawner.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T08:57:27.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Cube.cs",
+              "ToolTip": "D:\\\u042E\u043D\u0438\u0442\u0438\\RainOfCubes\\Assets\\Scripts\\Cube.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Cube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T08:53:32.429Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1537,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
