@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class CubeSpawner : BaseSpawner<Cube>
 {
-    [SerializeField] private Spawner _spawner;
+    [SerializeField] private SpawnArea _spawner;
 
     private float _repeatRate = 1f;
     private float _startTime = 0.0f;

@@ -8,9 +8,13 @@ public abstract class BaseSpawner<T> : MonoBehaviour where T : Element
 
     private ObjectPool<T> _pool;
 
-    public event Action Created;
-    public event Action Activated;
-    public event Action SpawnedTotal;
+    private int totalSpawned;
+    private int created;
+    private int active;
+
+    public event Action<int> Created;
+    public event Action<int, int> Activated;
+    public event Action<int> Returned;
 
     private void Awake()
     {
@@ -31,7 +35,10 @@ public abstract class BaseSpawner<T> : MonoBehaviour where T : Element
         element.gameObject.SetActive(true);
         element.Init();
 
-        Activated?.Invoke();
+        created++;
+        active++;
+
+        Activated?.Invoke(created, active);
     }
 
     protected virtual void DeactivateElement(T element)
@@ -44,14 +51,18 @@ public abstract class BaseSpawner<T> : MonoBehaviour where T : Element
         var element = Instantiate(_prefab);
         element.Dead += ReturnElement;
 
-        Created?.Invoke();
+        totalSpawned++;
+
+        Created?.Invoke(totalSpawned);
 
         return element;
     }
 
     private void ReturnElement(Element element)
     {
-        SpawnedTotal?.Invoke();
+        active--;
+
+        Returned?.Invoke(active);
 
         _pool.Release((T)element);
     }

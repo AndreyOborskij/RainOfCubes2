@@ -1,98 +1,58 @@
-using System;
 using TMPro;
 using UnityEngine;
 
-public class Counter : MonoBehaviour
+public class Counter<T> : MonoBehaviour where T : Element
 {
-    [SerializeField] private CubeSpawner _cubeSpawner;
-    [SerializeField] private BombSpawner _bombSpawner;
-    [SerializeField] private TextMeshProUGUI _cubeInfo;
-    [SerializeField] private TextMeshProUGUI _bombInfo;
+    [SerializeField] private TextMeshProUGUI _totalCreateInfo;
+    [SerializeField] private TextMeshProUGUI _createInfo;
+    [SerializeField] private TextMeshProUGUI _activateInfo;
 
-    private int totalSpawnedCubes;
-    private int createdCubes;
-    private int activeCubes;
-    private int totalSpawnedBombs;
-    private int createdBombs;
-    private int activeBombs;
-
-    private Action cubeCreatedHandler;
-    private Action cubeActivatedHandler;
-    private Action cubeTotalSpawnedHandler;
-    private Action bombCreatedHandler;
-    private Action bombActivatedHandler;
-    private Action bombTotalSpawnedHandler;
+    protected BaseSpawner<T> _spawner;
 
     private void OnEnable()
     {
-        _cubeSpawner.Created += () => Created(ElementType.Cube);
-        _cubeSpawner.Activated += () => Activated(ElementType.Cube);
-        _cubeSpawner.SpawnedTotal += () => Returned(ElementType.Cube);
-
-        _bombSpawner.Created += () => Created(ElementType.Bomb);
-        _bombSpawner.Activated += () => Activated(ElementType.Bomb);
-        _bombSpawner.SpawnedTotal += () => Returned(ElementType.Bomb);
-
-        _cubeSpawner.Created += cubeCreatedHandler;
-        _cubeSpawner.Activated += cubeActivatedHandler;
-        _cubeSpawner.SpawnedTotal += cubeTotalSpawnedHandler;
-
-        _bombSpawner.Created += bombCreatedHandler;
-        _bombSpawner.Activated += bombActivatedHandler;
-        _bombSpawner.SpawnedTotal += bombTotalSpawnedHandler;
+        _spawner.Created += Created;
+        _spawner.Activated += Activated;
+        _spawner.Returned += Returned;
     }
 
     private void OnDisable()
     {
-        _cubeSpawner.Created -= cubeCreatedHandler;
-        _cubeSpawner.Activated -= cubeActivatedHandler;
-        _cubeSpawner.SpawnedTotal -= cubeTotalSpawnedHandler;
-
-        _bombSpawner.Created -= bombCreatedHandler;
-        _bombSpawner.Activated -= bombActivatedHandler;
-        _bombSpawner.SpawnedTotal -= bombTotalSpawnedHandler;
+        _spawner.Created -= Created;
+        _spawner.Activated -= Activated;
+        _spawner.Returned -= Returned;
     }
 
-
-    private void Created(ElementType type)
+    private void Created(int count)
     {
-        if (type == ElementType.Cube)
-            totalSpawnedCubes++;
-        else
-            totalSpawnedBombs++;
-
-        Print();
+        Print(_totalCreateInfo, _createInfo, _activateInfo, count);
     }
 
-    private void Activated(ElementType type)
+    private void Activated(int createCount, int activateCount)
     {
-        if (type == ElementType.Cube)
-        {
-            createdCubes++;
-            activeCubes++;
-        }
-        else
-        {
-            createdBombs++;
-            activeBombs++;
-        }
-
-        Print();
+        Print(_totalCreateInfo, _createInfo, createCount, activateCount);
     }
 
-    private void Returned(ElementType type)
+    private void Returned(int count)
     {
-        if (type == ElementType.Cube)
-            activeCubes--;
-        else
-            activeBombs--;
-
-        Print();
+        Print(_activateInfo, count);
     }
 
-    private void Print()
+    private void Print(TextMeshProUGUI acticate, int count)
     {
-        _cubeInfo.text = $"{totalSpawnedCubes}     /      {createdCubes}     /     {activeCubes}";
-        _bombInfo.text = $"{totalSpawnedBombs}     /      {createdBombs}     /     {activeBombs}";
+        acticate.text = $"{count}";
+    }
+
+    private void Print(TextMeshProUGUI create, TextMeshProUGUI activate, int createCount, int activateCount)
+    {
+        create.text = $"{createCount}";
+        activate.text = $"{activateCount}";
+    }
+
+    private void Print(TextMeshProUGUI totalCreate, TextMeshProUGUI create, TextMeshProUGUI activate, int count)
+    {
+        totalCreate.text = $"{count}";
+        create.text = $"{count}";
+        activate.text = $"{count}";
     }
 }

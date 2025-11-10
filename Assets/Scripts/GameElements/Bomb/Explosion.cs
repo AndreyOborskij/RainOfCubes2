@@ -6,6 +6,8 @@ public class Explosion : MonoBehaviour
     private float _radius = 100f;
     private float _force = 500f;
 
+    private Collider[] _hits = new Collider[50];
+
     public void Activate()
     {
         Explode();
@@ -19,13 +21,15 @@ public class Explosion : MonoBehaviour
 
     private List<Rigidbody> GetExplodableObject()
     {
-        Collider[] hits = Physics.OverlapSphere(transform.position, _radius);
+        int hitCount = Physics.OverlapSphereNonAlloc(transform.position, _radius, _hits);
 
         List<Rigidbody> cubes = new();
 
-        foreach (Collider hit in hits)
+        for (int i = 0; i< hitCount; i++)
         {
-            if (hit.attachedRigidbody != null)
+            Collider hit = _hits[i];
+
+            if(hit.attachedRigidbody != null)
                 cubes.Add(hit.attachedRigidbody);
         }
 
